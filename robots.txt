@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://centered-daisy-968047.framer.app/sitemap.xml
